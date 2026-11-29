@@ -1,3 +1,24 @@
 # Pulsar-Aerospace
-Kerbalized RocketLab Electron &amp; Neutron (probably) Parts on KSP
-everything in this repo is WIP. for more informations you can talk with us on our [discord.](https://discord.gg/zcpjqQGWV)
+RocketLab Electron and Other rocket parts for KSP: battery-powered engines, a carbon-fibre tank and (probably) more.
+
+As the mod is WIP we are putting here the list of the features that are on the game and the ones that was planned.
+
+
+| Feature          | Added |
+|------------------|-------|
+|Electric Engine(s) | ✅    |
+| Power Pack       | ✅    |
+| Fuel Tank        | ✅    |
+| Parachuted Tank Interstage  | ❌    |
+| Jettison Capable Batteries  | ❌    |
+| Kick Stage Tank & Engine       | ❌    |
+| Payload System       | ❌    |
+| Branding |❌ |
+
+
+Also, Hello! my name is davzz and this is my first handmade mod with the things i want and i love blender.
+
+Disclaimer: Claude by anthropic is being my "Teacher" in blender and he is making some scripts to help me on the creation. CFG's, Models and Textures fully by me.
+
+
+
