@@ -16,7 +16,7 @@ As the mod is WIP we are putting here the list of the features that are on the g
 | Branding |❌ |
 
 
-Also, Hello! my name is davzz and this is my first handmade mod with the things i want and i love blender.
+Also, Hello! my name is davzz and this is my first handmade mod with the things i want and i love blender. this is a temporary readme.md until i finish the mod. while, im going to launch some alphas and betas for you guys 🚀
 
 Disclaimer: Claude by anthropic is being my "Teacher" in blender and he is making some scripts to help me on the creation. CFG's, Models and Textures fully by me.
 
