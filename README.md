@@ -11,6 +11,7 @@ As the mod is WIP we are putting here the list of the features that are on the g
 | Fuel Tank        | ✅    |
 | Parachuted Tank Interstage  | ❌    |
 | Jettison Capable Batteries  | ❌    |
+| Interstage  | ✅    |
 | Kick Stage Tank & Engine       | ❌    |
 | Payload System       | ❌    |
 | Branding |❌ |
